@@ -1,0 +1,78 @@
+# เว็บไซต์ตัวอย่างสำหรับ Week 12 — แก้ Markdown และ YAML เท่านั้น
+# หากเปลี่ยนชื่อ Repository ต้องแก้ baseurl ให้ตรงกับชื่อใหม่
+
+title: "Andaman Creative Hub"
+description: "แคตตาล็อกสินค้าและคู่มือบริการ — เว็บไซต์ตัวอย่าง Markdown"
+url: "https://it2027.github.io"
+baseurl: "/markdown-showcase"
+
+# ธีมสำเร็จรูป Just the Docs (ไม่ต้องเขียน HTML/CSS/JS)
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+
+# เลือกสี light หรือ dark — เปลี่ยนบรรทัดนี้บรรทัดเดียว
+color_scheme: light
+
+# ฟังก์ชันของธีม
+search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+nav_enabled: true
+nav_sort: case_insensitive
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "กลับด้านบน"
+enable_copy_code_button: true
+
+# Flowchart แบบ Mermaid (โค้ดแผนภาพอยู่ใน Markdown)
+mermaid:
+  version: "9.4.3"
+
+# กล่องข้อความหลายสี ใช้ด้วย {: .tip } ใน Markdown
+callouts:
+  tip:
+    title: "เคล็ดลับ"
+    color: green
+  note:
+    title: "ข้อควรรู้"
+    color: blue
+  warning:
+    title: "ควรตรวจสอบ"
+    color: yellow
+  important:
+    title: "สำคัญ"
+    color: purple
+
+# เมนูเสริมมุมขวาบน
+aux_links:
+  "ดู Repository":
+    - "https://github.com/IT2027/markdown-showcase"
+aux_links_new_tab: true
+
+# ตั้งค่าลิงก์ Edit this page
+last_edit_timestamp: false
+gh_edit_link: true
+gh_edit_link_text: "แก้ไขหน้านี้บน GitHub"
+gh_edit_repository: "https://github.com/IT2027/markdown-showcase"
+gh_edit_branch: main
+gh_edit_view_mode: edit
+
+# ทำให้ footer แสดง Back to Top อย่างสม่ำเสมอ
+footer_content: "Andaman Creative Hub — เว็บไซต์ตัวอย่างเพื่อการศึกษา ข้อมูลสินค้าและราคาเป็นข้อมูลจำลอง"
+
+# ลดไฟล์คู่มือครูจากการแสดงบนเว็บไซต์จริง
+exclude:
+  - README.md
+  - TEACHER_GUIDE_TH.md
+  - STUDENT_GUIDE_TH.md
+  - LAB_A_TH.md
+  - LAB_B_TH.md
+  - MIGRATE_EXISTING_TH.md
+  - QUALITY_CHECK_TH.md
+  - LICENSE_NOTICE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .gitignore
