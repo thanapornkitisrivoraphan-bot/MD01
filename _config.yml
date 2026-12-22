@@ -3,8 +3,8 @@
 
 title: "Andaman Creative Hub"
 description: "แคตตาล็อกสินค้าและคู่มือบริการ — เว็บไซต์ตัวอย่าง Markdown"
-url: "https://it2027.github.io"
-baseurl: "/markdown-showcase"
+url: "thanapornkitisrivoraphan-bot.io"
+baseurl: "/MD01"
 
 # ธีมสำเร็จรูป Just the Docs (ไม่ต้องเขียน HTML/CSS/JS)
 remote_theme: just-the-docs/just-the-docs@v0.12.0
